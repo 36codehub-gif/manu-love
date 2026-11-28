@@ -1,1 +1,0 @@
-Place your gallery images in this folder. Then list their paths in index.html.
