@@ -4,342 +4,481 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="theme-color" content="#08040c">
-<title>MANJU | DARK QUEEN</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#080608">
+<title>MANJU — THE BAD GIRL ♛</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+:root{
+ --bg:#080608;
+ --red:#a5162d;
+ --gold:#d5b475;
+ --white:#f7f0e9;
+ --muted:#a69ba1;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
- background:#08040c;color:#fff;
+ background:var(--bg);
+ color:var(--white);
  font-family:Poppins,sans-serif;
  overflow-x:hidden;
 }
-:root{--pink:#ff2d91;--purple:#a855f7}
-body:before{
- content:"";position:fixed;inset:0;z-index:-2;
- background:
- radial-gradient(ellipse at 20% 20%,#9e145044,transparent 40%),
- radial-gradient(ellipse at 80% 80%,#7020aa44,transparent 45%);
+#stars{
+ position:fixed;inset:0;
+ width:100%;height:100%;
+ pointer-events:none;z-index:0;
 }
-#particles{position:fixed;inset:0;pointer-events:none;z-index:-1}
+.progress{
+ position:fixed;top:0;left:0;
+ width:0;height:3px;
+ background:linear-gradient(90deg,var(--red),var(--gold));
+ z-index:300;
+}
 header{
- height:75px;padding:0 7%;
- display:flex;align-items:center;justify-content:space-between;
- position:fixed;top:0;width:100%;z-index:100;
- background:#08040caa;backdrop-filter:blur(20px);
+ position:fixed;top:0;left:0;width:100%;
+ padding:19px 7%;
+ display:flex;justify-content:space-between;
+ align-items:center;z-index:200;
+ background:#080608d9;
+ backdrop-filter:blur(18px);
  border-bottom:1px solid #ffffff13;
 }
-.logo{
- font-family:Orbitron,sans-serif;font-weight:900;
- font-size:20px;color:var(--pink);
- text-shadow:0 0 20px var(--pink);
+.brand{
+ font-family:Cinzel,serif;
+ color:var(--gold);
+ font-weight:700;
+ font-size:15px;
+ letter-spacing:3px;
 }
-nav{display:flex;gap:25px}
+nav{display:flex;gap:20px}
 nav a{
- text-decoration:none;color:#ddd;font-size:11px;
- letter-spacing:2px;transition:.3s;
+ color:#ddd;text-decoration:none;
+ font-size:10px;letter-spacing:2px;
+ transition:.3s;
 }
-nav a:hover{color:var(--pink)}
-.hero{
- min-height:100vh;display:flex;align-items:center;
- justify-content:center;text-align:center;
- padding:110px 20px 60px;position:relative;
+nav a:hover{color:var(--gold)}
+.chapter{
+ min-height:100vh;
+ padding:120px 8%;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ position:relative;
+ overflow:hidden;
+ border-bottom:1px solid #ffffff0b;
 }
-.hero-content{max-width:900px}
-.crown{font-size:50px;filter:drop-shadow(0 0 20px #ff2d91)}
-.eyebrow{
- font-size:11px;letter-spacing:7px;color:#ff9acb;
- margin:20px 0;
+.chapter:after{
+ content:"";
+ position:absolute;
+ width:450px;height:450px;
+ border-radius:50%;
+ background:radial-gradient(circle,#a5162d16,transparent 70%);
+ pointer-events:none;
 }
-.hero h1{
- font-family:"Playfair Display",serif;
- font-size:clamp(65px,14vw,150px);
- line-height:1.1;font-weight:800;
- background:linear-gradient(120deg,#fff,#ff3d9c,#a855f7);
- background-clip:text;-webkit-background-clip:text;color:transparent;
- filter:drop-shadow(0 0 25px #ff2d9155);
+.content{
+ width:100%;max-width:850px;
+ position:relative;z-index:2;
 }
-.hero h2{
- font-family:Orbitron,sans-serif;
- font-size:clamp(17px,4vw,32px);
- letter-spacing:9px;margin-top:20px;
+.kicker{
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:7px;
+ margin-bottom:30px;
 }
-.hero p{
- color:#bcaebe;max-width:530px;margin:25px auto;
- font-size:13px;line-height:2;
+h1,h2{font-family:Cinzel,serif}
+h1{
+ font-size:clamp(48px,11vw,115px);
+ line-height:1.15;
+ font-weight:900;
+}
+h2{
+ font-size:clamp(30px,6vw,62px);
+ margin-bottom:30px;
+}
+.gradient{
+ background:linear-gradient(110deg,#fff,#d5b475,#9d2435);
+ color:transparent;
+ background-clip:text;
+ -webkit-background-clip:text;
+}
+.subtitle{
+ font-family:Cinzel,serif;
+ letter-spacing:8px;
+ font-size:clamp(13px,3vw,22px);
+ margin-top:20px;
+}
+p{
+ color:var(--muted);
+ line-height:2.1;
+ font-size:14px;
+ max-width:650px;
+ margin:auto;
+}
+.line{
+ width:75px;height:1px;
+ background:var(--gold);
+ margin:30px auto;
+}
+.crown{
+ font-size:65px;
+ color:var(--gold);
+ margin-bottom:20px;
+ text-shadow:0 0 30px #d5b47577;
 }
 .btn{
- display:inline-block;margin-top:15px;padding:15px 32px;
- border:1px solid var(--pink);border-radius:40px;
- background:linear-gradient(100deg,#ff2d91,#8029c9);
- color:white;text-decoration:none;font-size:12px;
- letter-spacing:2px;font-weight:700;
- box-shadow:0 0 30px #ff2d9155;
+ display:inline-block;
+ padding:15px 32px;
+ color:var(--gold);
+ border:1px solid #d5b47599;
+ text-decoration:none;
+ font-size:10px;
+ letter-spacing:3px;
+ margin-top:35px;
  transition:.4s;
+ background:transparent;
+ cursor:pointer;
 }
-.btn:hover{transform:translateY(-5px);box-shadow:0 0 45px #ff2d91}
-section{padding:100px 8%}
-.heading{
- text-align:center;margin-bottom:55px;
+.btn:hover{
+ background:var(--gold);
+ color:#090609;
+ box-shadow:0 0 35px #d5b47555;
+}
+.card{
+ max-width:800px;
+ margin:auto;
+ padding:50px 35px;
+ background:linear-gradient(140deg,#ffffff0b,#a5162d0b);
+ border:1px solid #d5b47538;
+ backdrop-filter:blur(15px);
+}
+.number{
+ color:var(--gold);
+ font-family:Cinzel,serif;
+ font-size:12px;
+ letter-spacing:5px;
+ margin-bottom:25px;
+}
+.quote{
  font-family:"Playfair Display",serif;
- font-size:clamp(35px,6vw,60px);
- color:#ff6bb0;
+ font-size:clamp(23px,4vw,38px);
+ line-height:1.6;
+ font-style:italic;
+ color:#eee1d2;
 }
-.heading span{color:white}
-.about{
- max-width:800px;margin:auto;text-align:center;
- padding:55px 35px;border-radius:25px;
- background:linear-gradient(135deg,#ffffff0b,#ff2d9110);
- border:1px solid #ff2d9144;
- backdrop-filter:blur(20px);
- box-shadow:0 20px 80px #0008;
+.timeline{
+ max-width:650px;
+ margin:auto;
+ text-align:left;
+ border-left:1px solid var(--gold);
 }
-.about h3{font-size:27px;margin-bottom:20px}
-.about p{color:#c6b8c7;line-height:2.1;font-size:14px}
-.stats{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:15px;max-width:750px;margin:40px auto 0;
+.event{
+ padding:5px 0 40px 35px;
+ position:relative;
 }
-.stat{
- padding:25px 10px;text-align:center;
- border:1px solid #ffffff19;border-radius:18px;
- background:#ffffff08;
+.event:before{
+ content:"";
+ position:absolute;left:-5px;top:10px;
+ width:9px;height:9px;
+ border-radius:50%;
+ background:var(--gold);
+ box-shadow:0 0 15px var(--gold);
 }
-.stat strong{display:block;color:#ff6baa;font-size:24px}
-.stat small{color:#a99aaa;font-size:10px;letter-spacing:2px}
-.gallery{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:20px;
+.event h3{
+ font-family:Cinzel,serif;
+ color:var(--gold);
+ margin-bottom:12px;
+ font-size:16px;
 }
-.photo{
- height:330px;border-radius:20px;overflow:hidden;
- position:relative;border:1px solid #ff2d9144;
- background:linear-gradient(145deg,#32152f,#14091c);
- transition:.4s;
+.final{
+ background:radial-gradient(ellipse at center,#3b101a 0%,#080608 70%);
 }
-.photo:hover{transform:scale(1.025);box-shadow:0 0 30px #ff2d9166}
-.photo img{width:100%;height:100%;object-fit:cover}
-.photo .placeholder{
- position:absolute;inset:0;display:grid;
- place-content:center;text-align:center;color:#ff8abd;
- font-size:13px;letter-spacing:2px;
+.reveal{
+ opacity:0;
+ transform:translateY(35px);
+ transition:opacity 1s ease,transform 1s ease;
 }
-.photo input{display:none}
-.photo label{
- position:absolute;bottom:15px;left:50%;transform:translateX(-50%);
- background:#09000dcc;padding:10px 16px;border-radius:30px;
- font-size:11px;cursor:pointer;border:1px solid #ff2d91;
- white-space:nowrap;
+.reveal.show{
+ opacity:1;
+ transform:translateY(0);
 }
-.secret{
- max-width:700px;margin:auto;text-align:center;
- padding:50px 25px;border-radius:25px;
- border:1px solid #ff2d9155;
- background:linear-gradient(130deg,#ff2d9116,#a855f722);
-}
-.secret p{color:#ddc9dd;line-height:2}
-#secretText{display:none;margin-top:25px;color:#ff9acb}
-.reveal{cursor:pointer}
 footer{
- padding:40px 15px;text-align:center;
- border-top:1px solid #ffffff16;color:#9e8d9e;
- font-size:11px;letter-spacing:2px;
-}
-.music{
- position:fixed;bottom:25px;right:22px;
- width:55px;height:55px;border-radius:50%;
- background:#200c25;color:white;border:1px solid var(--pink);
- font-size:22px;z-index:100;cursor:pointer;
- box-shadow:0 0 25px #ff2d9166;
-}
-.heart{
- position:fixed;bottom:-30px;pointer-events:none;
- color:#ff2d91;animation:float 5s linear forwards;
- z-index:5;
-}
-@keyframes float{
- to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+ text-align:center;
+ padding:35px 15px;
+ border-top:1px solid #ffffff13;
+ color:#80747b;
+ font-size:10px;
+ letter-spacing:3px;
 }
 @media(max-width:600px){
- header{padding:0 5%}
- nav{gap:12px}
- nav a{font-size:9px;letter-spacing:0}
- .logo{font-size:15px}
- section{padding:75px 6%}
- .about{padding:35px 20px}
- .stats{gap:8px}
- .stat{padding:20px 5px}
- .stat strong{font-size:19px}
- .stat small{font-size:8px}
+ header{padding:17px 5%}
+ .brand{font-size:11px;letter-spacing:1px}
+ nav{gap:10px}
+ nav a{font-size:8px;letter-spacing:0}
+ .chapter{padding:110px 6%}
+ .card{padding:35px 20px}
+ p{font-size:13px}
 }
 </style>
 </head>
 
 <body>
-<canvas id="particles"></canvas>
+
+<canvas id="stars"></canvas>
+<div class="progress" id="progress"></div>
 
 <header>
- <div class="logo">♡ MANJU</div>
+ <div class="brand">♛ MANJU</div>
  <nav>
   <a href="#home">HOME</a>
-  <a href="#about">ABOUT</a>
-  <a href="#gallery">GALLERY</a>
-  <a href="#secret">SECRET</a>
+  <a href="#story">STORY</a>
+  <a href="#lessons">LESSONS</a>
+  <a href="#end">END</a>
  </nav>
 </header>
 
-<main>
-<section class="hero" id="home">
- <div class="hero-content">
+<!-- 01 INTRO -->
+<section class="chapter" id="home">
+ <div class="content reveal">
   <div class="crown">♛</div>
-  <div class="eyebrow">WELCOME TO HER WORLD</div>
-  <h1>MANJU</h1>
-  <h2>THE DARK QUEEN</h2>
+  <div class="kicker">WELCOME TO THE WORLD OF</div>
+  <h1 class="gradient">MANJU</h1>
+  <div class="subtitle">THE BAD GIRL</div>
+  <div class="line"></div>
   <p>
-   Not everyone can understand her.
-   Not everyone can match her energy.
-   She is rare, fearless and beautifully different.
+   Every person has a story.
+   Every chapter has a meaning.
+   This is an artistic reflection on memories,
+   emotions and the courage to move forward.
   </p>
-  <a href="#about" class="btn">ENTER HER WORLD ✦</a>
+  <a href="#story" class="btn">EXPLORE THE CHAPTERS ↓</a>
  </div>
 </section>
 
-<section id="about">
- <h2 class="heading">THE <span>QUEEN</span></h2>
- <div class="about">
-  <h3>👑 A Different Kind Of Girl</h3>
+<!-- 02 -->
+<section class="chapter" id="story">
+ <div class="content reveal">
+  <div class="number">CHAPTER 01 / THE BEGINNING</div>
+  <h2>EVERY STORY<br><span class="gradient">STARTS SOMEWHERE</span></h2>
+  <div class="card">
+   <div class="quote">"Some moments become memories before we even realize it."</div>
+   <div class="line"></div>
+   <p>
+    जिंदगी में कुछ पल हमेशा याद रहते हैं।
+    उनकी अहमियत समय के साथ समझ आती है।
+   </p>
+  </div>
+ </div>
+</section>
+
+<!-- 03 -->
+<section class="chapter">
+ <div class="content reveal">
+  <div class="number">CHAPTER 02 / EXPECTATIONS</div>
+  <h2>THE ART OF<br><span class="gradient">EXPECTATIONS</span></h2>
+  <p class="quote">
+   "Not everything we imagine becomes reality."
+  </p>
+  <div class="line"></div>
   <p>
-   She has her own personality, her own dreams
-   and her own beautiful way of seeing the world.
-   Confidence is her style. Self-respect is her crown.
-   She doesn't follow the crowd. She creates her own story.
-  </p>
- </div>
- <div class="stats">
-  <div class="stat"><strong>100%</strong><small>UNIQUE</small></div>
-  <div class="stat"><strong>∞</strong><small>ATTITUDE</small></div>
-  <div class="stat"><strong>👑</strong><small>QUEEN ENERGY</small></div>
- </div>
-</section>
-
-<section id="gallery">
- <h2 class="heading">HER <span>UNIVERSE</span></h2>
- <div class="gallery">
-  <div class="photo">
-   <img id="img1" src="" alt="" style="display:none">
-   <div class="placeholder" id="ph1">✦ PHOTO ONE ✦</div>
-   <label for="file1">＋ ADD PHOTO</label>
-   <input id="file1" type="file" accept="image/*" onchange="upload(this,'img1','ph1')">
-  </div>
-  <div class="photo">
-   <img id="img2" src="" alt="" style="display:none">
-   <div class="placeholder" id="ph2">✦ PHOTO TWO ✦</div>
-   <label for="file2">＋ ADD PHOTO</label>
-   <input id="file2" type="file" accept="image/*" onchange="upload(this,'img2','ph2')">
-  </div>
-  <div class="photo">
-   <img id="img3" src="" alt="" style="display:none">
-   <div class="placeholder" id="ph3">✦ PHOTO THREE ✦</div>
-   <label for="file3">＋ ADD PHOTO</label>
-   <input id="file3" type="file" accept="image/*" onchange="upload(this,'img3','ph3')">
-  </div>
- </div>
-</section>
-
-<section id="secret">
- <h2 class="heading">A <span>SECRET</span> NOTE</h2>
- <div class="secret">
-  <p>A little mystery is always beautiful... ♡</p>
-  <button class="btn reveal" onclick="reveal()">UNLOCK SECRET ✨</button>
-  <p id="secretText">
-   Dear Manju,<br><br>
-   Never stop being yourself.
-   Your dreams deserve your courage.
-   Keep shining in your own beautiful way. ♡
+   कभी हम भविष्य की बहुत सारी कल्पनाएं करते हैं।
+   लेकिन जिंदगी का अपना एक अलग रास्ता होता है।
   </p>
  </div>
 </section>
-</main>
+
+<!-- 04 -->
+<section class="chapter">
+ <div class="content reveal">
+  <div class="number">CHAPTER 03 / SILENCE</div>
+  <h2>WHEN WORDS<br>FADE AWAY</h2>
+  <div class="line"></div>
+  <p class="quote">
+   "Silence can be a beautiful way to find peace."
+  </p>
+  <div class="line"></div>
+  <p>
+   हर सवाल का जवाब मिलना जरूरी नहीं।
+   कभी-कभी खामोशी को स्वीकार करना ही समझदारी है।
+  </p>
+ </div>
+</section>
+
+<!-- 05 -->
+<section class="chapter">
+ <div class="content reveal">
+  <div class="number">CHAPTER 04 / EMOTIONS</div>
+  <h2 class="gradient">BEYOND EMOTIONS</h2>
+  <div class="card">
+   <p class="quote">
+    "Feeling deeply is not weakness. Healing is strength."
+   </p>
+   <div class="line"></div>
+   <p>
+    भावनाओं को समझना और उन्हें सही तरीके से स्वीकार करना
+    जीवन का एक महत्वपूर्ण हिस्सा है।
+   </p>
+  </div>
+ </div>
+</section>
+
+<!-- 06 -->
+<section class="chapter">
+ <div class="content reveal">
+  <div class="number">CHAPTER 05 / THE LESSONS</div>
+  <h2>LESSONS<br><span class="gradient">FOR LIFE</span></h2>
+  <div class="timeline">
+   <div class="event">
+    <h3>01 — SELF RESPECT</h3>
+    <p>खुद की इज्जत और सीमाओं का सम्मान करना।</p>
+   </div>
+   <div class="event">
+    <h3>02 — ACCEPTANCE</h3>
+    <p>जो बदल नहीं सकते, उसे स्वीकार करना।</p>
+   </div>
+   <div class="event">
+    <h3>03 — PATIENCE</h3>
+    <p>समय को अपना काम करने देना।</p>
+   </div>
+   <div class="event">
+    <h3>04 — PERSONAL GROWTH</h3>
+    <p>अपने लक्ष्य और भविष्य पर ध्यान देना।</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 07 -->
+<section class="chapter" id="lessons">
+ <div class="content reveal">
+  <div class="number">CHAPTER 06 / NEW BEGINNING</div>
+  <h2>A NEW<br><span class="gradient">CHAPTER</span></h2>
+  <p class="quote">
+   "The next chapter can be better than the last."
+  </p>
+  <div class="line"></div>
+  <p>
+   हर दिन एक नया अवसर है।
+   अपने सपनों, मेहनत और भविष्य को प्राथमिकता देना जरूरी है।
+  </p>
+ </div>
+</section>
+
+<!-- 08 -->
+<section class="chapter">
+ <div class="content reveal">
+  <div class="number">CHAPTER 07 / NO BITTERNESS</div>
+  <h2>PEACE OVER<br>BITTERNESS</h2>
+  <div class="line"></div>
+  <p class="quote">
+   "Let go of anger. Keep the wisdom."
+  </p>
+  <div class="line"></div>
+  <p>
+   किसी के प्रति नफरत रखने से बेहतर है
+   खुद को बेहतर बनाने पर ध्यान देना।
+  </p>
+ </div>
+</section>
+
+<!-- 09 -->
+<section class="chapter">
+ <div class="content reveal">
+  <div class="number">CHAPTER 08 / THE FUTURE</div>
+  <h2 class="gradient">THE FUTURE IS YOURS</h2>
+  <div class="card">
+   <p class="quote">
+    "Your future deserves more attention than your past."
+   </p>
+   <div class="line"></div>
+   <p>
+    नए लक्ष्य बनाओ। नई चीजें सीखो।
+    और अपनी जिंदगी को सकारात्मक दिशा में आगे बढ़ाओ।
+   </p>
+  </div>
+ </div>
+</section>
+
+<!-- 10 FINAL -->
+<section class="chapter final" id="end">
+ <div class="content reveal">
+  <div class="crown">✦</div>
+  <div class="number">THE FINAL CHAPTER</div>
+  <h1 class="gradient">THE END.</h1>
+  <div class="subtitle">MANJU — THE BAD GIRL</div>
+  <div class="line"></div>
+  <p class="quote">
+   "Some chapters close quietly.
+   Life continues beautifully."
+  </p>
+  <p style="margin-top:30px">
+   A story of memories, lessons and moving forward.
+   Choose kindness. Choose dignity. Choose peace.
+  </p>
+  <a href="#home" class="btn">BACK TO BEGINNING ↑</a>
+ </div>
+</section>
 
 <footer>
- ♛ MANJU — THE DARK QUEEN ♛
- <p style="margin-top:12px">DESIGNED WITH LOVE · © 2026</p>
+ ♛ MANJU — THE BAD GIRL ♛
+ <p style="margin-top:15px">A CREATIVE STORY · © 2026</p>
 </footer>
 
-<button class="music" onclick="toggleMusic()" id="musicBtn">♫</button>
-<audio id="music" loop src="music.mp3"></audio>
-
 <script>
-function upload(input,imgId,placeholderId){
- if(!input.files[0])return;
- const url=URL.createObjectURL(input.files[0]);
- const img=document.getElementById(imgId);
- img.src=url;img.style.display="block";
- document.getElementById(placeholderId).style.display="none";
-}
+// Reveal animations
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("show");
+  }
+ });
+},{threshold:.15});
 
-function reveal(){
- const t=document.getElementById("secretText");
- t.style.display=t.style.display==="block"?"none":"block";
-}
+document.querySelectorAll(".reveal").forEach(el=>{
+ observer.observe(el);
+});
 
-let isPlaying=false;
-const music=document.getElementById("music");
-async function toggleMusic(){
- if(!isPlaying){
-  try{
-   await music.play();
-   isPlaying=true;
-   document.getElementById("musicBtn").innerHTML="Ⅱ";
-  }catch(e){alert("Add music.mp3 in the same folder first!")}
- }else{
-  music.pause();isPlaying=false;
-  document.getElementById("musicBtn").innerHTML="♫";
- }
-}
+// Reading progress
+window.addEventListener("scroll",()=>{
+ const max=document.documentElement.scrollHeight-innerHeight;
+ document.getElementById("progress").style.width=
+ (max>0?scrollY/max*100:0)+"%";
+});
 
-// Floating hearts
-setInterval(()=>{
- const h=document.createElement("div");
- h.className="heart";
- h.innerHTML=["♡","♥","✦","✧"][Math.floor(Math.random()*4)];
- h.style.left=Math.random()*100+"vw";
- h.style.fontSize=(12+Math.random()*20)+"px";
- document.body.appendChild(h);
- setTimeout(()=>h.remove(),5000);
-},700);
-
-// Animated particles
-const canvas=document.getElementById("particles");
+// Star particle animation
+const canvas=document.getElementById("stars");
 const ctx=canvas.getContext("2d");
-let particles=[];
+let stars=[];
+
 function resize(){
  canvas.width=innerWidth;
  canvas.height=innerHeight;
 }
-resize();window.addEventListener("resize",resize);
+window.addEventListener("resize",resize);
+resize();
 
-for(let i=0;i<65;i++){
- particles.push({
+for(let i=0;i<90;i++){
+ stars.push({
   x:Math.random()*innerWidth,
   y:Math.random()*innerHeight,
-  r:Math.random()*2+0.5,
-  s:Math.random()*0.5+0.15
+  r:Math.random()*1.5,
+  speed:Math.random()*.3+.08
  });
 }
+
 function animate(){
  ctx.clearRect(0,0,canvas.width,canvas.height);
- particles.forEach(p=>{
+ stars.forEach(s=>{
   ctx.beginPath();
-  ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-  ctx.fillStyle="rgba(255,80,170,.55)";
+  ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+  ctx.fillStyle="rgba(213,180,117,.55)";
   ctx.fill();
-  p.y-=p.s;
-  if(p.y<0)p.y=canvas.height;
+  s.y-=s.speed;
+  if(s.y<0){
+   s.y=canvas.height;
+   s.x=Math.random()*canvas.width;
+  }
  });
  requestAnimationFrame(animate);
 }
